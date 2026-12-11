@@ -175,7 +175,7 @@ describe('claim batch actions', () => {
       });
       expect(dispatch).toHaveBeenCalledWith({
         type: 'CORE_ALERT',
-        payload: { title: 'BatchRun.errorHeader', message: 'BatchRun.errorDetail', detail: undefined },
+        payload: { title: 'BatchRun.errorHeader', message: 'BatchRun.errorDetail', detail: undefined, type: 'error' },
       });
     });
   });
